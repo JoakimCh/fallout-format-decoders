@@ -1,5 +1,5 @@
-# Preservation and release preparation
+# Fallout Format Decoders release preparation
 
-Preserve newer local game development and March 7 working tech demo as distinct baselines; compare decoder sources and pathfinding experiments. Use legal fixtures; no original game assets. MAP currently rejects Fallout 1.
+The local archive and preparation branch agree on the DAT, FRM, ACM, LST, MSG, PAL and decoder selection files inspected. The MAP and PRO decoders and several game UI files differ. Keep those variants under review until format fixtures establish the intended behavior. The current workshop smoke check decoded a synthetic MSG record and normalized its audio filename.
 
-This is a preparation checkpoint, not a release. Default branch unchanged. Full local parity and runtime validation not yet established. Preserve existing license.
+Before tagging a version, add redistributable or synthetic fixtures for each advertised format, document format coverage and the decoder entry points, and verify a clean source-only package. Commercial game assets stay out of test and release packages.
